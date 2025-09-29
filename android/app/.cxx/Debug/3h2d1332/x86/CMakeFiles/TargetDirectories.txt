@@ -1,0 +1,2 @@
+/Users/user/AndroidStudioProjects/zpickup-2024/android/app/.cxx/Debug/3h2d1332/x86/CMakeFiles/edit_cache.dir
+/Users/user/AndroidStudioProjects/zpickup-2024/android/app/.cxx/Debug/3h2d1332/x86/CMakeFiles/rebuild_cache.dir

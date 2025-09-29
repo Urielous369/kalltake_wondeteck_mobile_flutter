@@ -1,0 +1,2 @@
+/Users/user/AndroidStudioProjects/zpickup-2024/android/app/.cxx/RelWithDebInfo/5gh6n3tm/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/user/AndroidStudioProjects/zpickup-2024/android/app/.cxx/RelWithDebInfo/5gh6n3tm/armeabi-v7a/CMakeFiles/rebuild_cache.dir
